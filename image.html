@@ -12,6 +12,26 @@
         <a href="index.html">Busqueda basica</a>
         <a href="advanced.html">Busqueda Avanzada</a>
     </nav>
+
+    <div class="main-container centered-layout">
+        <div class="logo">
+            <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo">
+            <span class="logo-subtext">imágenes</span>
+        </div>
+
+        <form action="https://www.google.com/search" method="GET">
+            <input type="hidden" name="tbm" value="isch">
+
+            <div class="search-bar-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" name="q" class="main-search-input" required>
+            </div>
+            
+            <div class="button-container">
+                <input type="submit" value="Buscar imágenes" class="btn-regular">
+            </div>
+        </form>
+    </div>
 </body>
 
 </html>
