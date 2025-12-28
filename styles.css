@@ -1,0 +1,116 @@
+/* reset y fuentes */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #202124;
+}
+
+/* nav*/
+.top-nav {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 30px;
+    align-items: center;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: #202124;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+/* centrado */
+.centered-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.logo {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.logo-subtext {
+    color: #4285f4;
+    font-size: 16px;
+    position: absolute;
+    bottom: 0;
+    right: -60px;
+    font-weight: bold;
+}
+
+/* busqueda sin bordes */
+
+.search-bar-container {
+    width: 584px;
+    max-width: 90%;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px; /* Clave para el look de Google */
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.search-bar-container:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+}
+.main-search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    height: 30px;
+}
+
+/* botones */
+.btn-regular {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* busqueda avanzada */
+.header-advanced {
+    padding: 20px 30px;
+    font-size: 20px;
+    color: #d93025;
+}
+.advanced-layout { margin: 0 30px; max-width: 1200px; }
+.separator { border: 0; border-bottom: 1px solid #ebebeb; margin-bottom: 30px; }
+.advanced-title { font-size: 16px; font-weight: 500; margin-bottom: 15px; }
+
+.form-row { display: flex; margin-bottom: 10px; align-items: center; }
+.label-col { width: 180px; color: #222; }
+.input-col { flex-grow: 1; max-width: 500px; }
+
+.advanced-input {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #d9d9d9;
+}
+.advanced-input:focus { border: 1px solid #4d90fe; outline: none; }
+
+.right-align { text-align: right; }
+.btn-blue {
+    background-color: #4d90fe;
+    border: 1px solid #3079ed;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 2px;
+    cursor: pointer;
+}
